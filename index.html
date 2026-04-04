@@ -3,163 +3,113 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Elite Fitness</title>
+<title>Elite Gym</title>
 
 <style>
 body {
   margin:0;
-  font-family: Arial;
-  background:#0a0a0a;
+  font-family: Arial, sans-serif;
+  background:#0f0f0f;
   color:white;
-  scroll-behavior:smooth;
 }
-
-/* NAV */
-nav{
-  position:sticky;
-  top:0;
-  display:flex;
-  justify-content:space-between;
-  padding:15px;
-  background:black;
-}
-nav h1{color:yellow;}
-nav a{
-  color:white;
-  margin:0 10px;
-  text-decoration:none;
-}
-nav a:hover{color:yellow}
 
 /* HERO */
-.hero{
+.hero {
   height:100vh;
+  background:url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f') center/cover no-repeat;
   display:flex;
-  flex-direction:column;
   justify-content:center;
   align-items:center;
   text-align:center;
-  background:url('https://images.unsplash.com/photo-1558611848-73f7eb4001ab') center/cover;
+  animation: fadeIn 2s ease;
 }
-.hero h1{
-  font-size:45px;
+
+.hero h1 {
+  font-size:50px;
 }
-.hero span{color:yellow;}
-.btn{
-  margin-top:20px;
+
+.btn {
   padding:12px 25px;
-  background:yellow;
-  border:none;
-  font-weight:bold;
-  cursor:pointer;
+  background:#ff3c3c;
+  color:white;
+  text-decoration:none;
+  border-radius:5px;
 }
-.btn:hover{transform:scale(1.1);}
 
 /* SECTION */
-section{padding:60px 20px; text-align:center;}
+.section {
+  padding:50px 20px;
+  text-align:center;
+}
 
 /* CARDS */
-.cards{
+.cards {
   display:flex;
+  gap:20px;
   flex-wrap:wrap;
   justify-content:center;
-  gap:20px;
 }
-.card{
-  background:#111;
-  padding:20px;
+
+.card {
+  background:#1c1c1c;
   width:250px;
+  border-radius:10px;
+  overflow:hidden;
   transition:0.3s;
 }
-.card:hover{
-  transform:scale(1.1);
-  box-shadow:0 0 15px yellow;
+
+.card:hover {
+  transform:scale(1.05);
 }
 
-/* PRICING */
-.price{
-  background:#111;
-  padding:20px;
-  margin:10px;
-  display:inline-block;
+.card img {
+  width:100%;
+  height:200px;
+  object-fit:cover;
 }
-.price h2{color:yellow}
 
-/* CONTACT BUTTON */
-.contact-btn{
-  padding:12px 25px;
-  background:yellow;
-  border:none;
-  font-weight:bold;
-  cursor:pointer;
-}
-.contact-btn:hover{transform:scale(1.1);}
-
-/* WHATSAPP */
-.whatsapp{
-  position:fixed;
-  bottom:20px;
-  right:20px;
-  background:green;
-  padding:15px;
-  border-radius:50%;
-  font-size:20px;
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
 }
 </style>
 </head>
 
 <body>
 
-<nav>
-  <h1>GYM</h1>
-  <div>
-    <a href="#">Home</a>
-    <a href="#services">Services</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
-
+<!-- HERO -->
 <div class="hero">
-  <h1>TRANSFORM <span>YOUR BODY</span></h1>
-  <button class="btn" onclick="document.getElementById('contact').scrollIntoView()">Join Now</button>
+  <div>
+    <h1>Elite Fitness Gym</h1>
+    <p>Transform Your Body Today</p>
+    <a href="#" class="btn">Join Now</a>
+  </div>
 </div>
 
-<section id="services">
+<!-- SERVICES -->
+<div class="section">
   <h2>Our Services</h2>
   <div class="cards">
-    <div class="card">Weight Training</div>
-    <div class="card">Cardio</div>
-    <div class="card">Personal Trainer</div>
-  </div>
-</section>
 
-<section id="pricing">
-  <h2>Pricing</h2>
-  <div class="price">
-    <h2>Basic</h2>
-    <p>$20/month</p>
-  </div>
-  <div class="price">
-    <h2>Standard</h2>
-    <p>$40/month</p>
-  </div>
-  <div class="price">
-    <h2>Premium</h2>
-    <p>$60/month</p>
-  </div>
-</section>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1594737625785-cf2c1f0d3c6b">
+      <h3>Personal Training</h3>
+    </div>
 
-<section id="contact">
-  <h2>Contact Us</h2>
-  <p>Click below to chat directly on WhatsApp</p>
-  <a href="https://wa.me/919999999999" target="_blank">
-    <button class="contact-btn">Chat on WhatsApp</button>
-  </a>
-</section>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001ab">
+      <h3>Weight Loss</h3>
+    </div>
 
-<!-- FLOATING WHATSAPP -->
-<a class="whatsapp" href="https://wa.me/919999999999" target="_blank">💬</a>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+      <h3>Muscle Building</h3>
+    </div>
+
+  </div>
+</div>
 
 </body>
-  </html>
+</html>
+  
