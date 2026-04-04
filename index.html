@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Fitness</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  background:#0a0a0a;
+  color:white;
+  scroll-behavior:smooth;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+  background:black;
+}
+nav h1{color:yellow;}
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+}
+nav a:hover{color:yellow}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:url('https://images.unsplash.com/photo-1558611848-73f7eb4001ab') center/cover;
+}
+.hero h1{
+  font-size:45px;
+}
+.hero span{color:yellow;}
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  background:yellow;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+.btn:hover{transform:scale(1.1);}
+
+/* SECTION */
+section{padding:60px 20px; text-align:center;}
+
+/* CARDS */
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+.card{
+  background:#111;
+  padding:20px;
+  width:250px;
+  transition:0.3s;
+}
+.card:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 15px yellow;
+}
+
+/* PRICING */
+.price{
+  background:#111;
+  padding:20px;
+  margin:10px;
+  display:inline-block;
+}
+.price h2{color:yellow}
+
+/* CONTACT BUTTON */
+.contact-btn{
+  padding:12px 25px;
+  background:yellow;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+.contact-btn:hover{transform:scale(1.1);}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:green;
+  padding:15px;
+  border-radius:50%;
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>GYM</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>TRANSFORM <span>YOUR BODY</span></h1>
+  <button class="btn" onclick="document.getElementById('contact').scrollIntoView()">Join Now</button>
+</div>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Weight Training</div>
+    <div class="card">Cardio</div>
+    <div class="card">Personal Trainer</div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="price">
+    <h2>Basic</h2>
+    <p>$20/month</p>
+  </div>
+  <div class="price">
+    <h2>Standard</h2>
+    <p>$40/month</p>
+  </div>
+  <div class="price">
+    <h2>Premium</h2>
+    <p>$60/month</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Click below to chat directly on WhatsApp</p>
+  <a href="https://wa.me/919999999999" target="_blank">
+    <button class="contact-btn">Chat on WhatsApp</button>
+  </a>
+</section>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/919999999999" target="_blank">💬</a>
+
+</body>
+  </html>
